@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="profile-card">
+        <h1>Артур</h1>
+        <p>Я студент и изучаю веб-разработку.</p>
+
+        <button class="btn primary" id="toggle">
+            Показать интересы
+        </button>
+
+        <p id="interests" hidden>
+            Мои интересы: спорт, программирование и игры.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
