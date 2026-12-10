@@ -1,0 +1,23 @@
+1 задание
+1.B
+2.C
+3.A
+4.C
+5.C
+6.B
+7.B
+8.B
+9.B
+10.B
+часть 2.
+кейс 2.1.
+проблема: padding и border увеличивают ширину карточки
+решение: добавить box-sizing:border-box.
+```css
+.card {
+  width: 300px;
+  padding: 30px;
+  border: 5px solid #7C3AED;
+  box-sizing: border-box;
+}
+```
