@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адаптивный сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Адаптивный сайт</h1>
+    <p>Практическая работа по HTML и CSS</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Адаптивный дизайн</h2>
+
+      <img
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
+        alt="Рабочее место программиста"
+      >
+
+      <p>
+        Этот сайт автоматически подстраивается под размер
+        экрана компьютера, планшета и смартфона.
+        Изображение не выходит за границы контейнера.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Мобильная адаптация</h2>
+      <p>
+        Благодаря гибкой ширине контейнера и правильным
+        настройкам CSS горизонтальная прокрутка отсутствует.
+      </p>
+
+      <a class="button" href="#footer">Подробнее</a>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>Практическая работа — 2026</p>
+  </footer>
+
+</body>
+</html>
